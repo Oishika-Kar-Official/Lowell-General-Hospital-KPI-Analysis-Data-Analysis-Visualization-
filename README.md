@@ -3,7 +3,7 @@
 ## Overview
 This project focuses on analyzing key performance indicators (KPIs) for Lowell General Hospital using data-driven techniques. The objective is to derive actionable insights that can help improve operational efficiency, patient care, and overall hospital performance.
 
-This academic project was developed to apply data analytics and machine learning concepts learned in class and to strengthen practical understanding through real-world data analysis.
+This project was developed to apply data analytics and machine learning concepts learned in class and to strengthen practical understanding through real-world data analysis.
 
 ---
 
