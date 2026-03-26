@@ -6,6 +6,8 @@ This project focuses on analyzing key performance indicators (KPIs) for Lowell G
 This project was developed to apply data analytics and machine learning concepts learned in class and to strengthen practical understanding through real-world data analysis.
 
 ---
+Disclaimer: This is an independent project and is not affiliated with or endorsed by Lowell General Hospital.
+---
 
 ## Problem Statement
 Hospitals generate large volumes of data across departments, but extracting meaningful insights from this data can be challenging. This project aims to analyze hospital KPIs to:
